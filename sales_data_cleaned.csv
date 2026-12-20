@@ -1,0 +1,7 @@
+Order_ID,Product,Quantity,Unit_Price,Region,Total_Sales
+101,Laptop,2,80000,Punjab,160000
+102,Mouse,5,1500,Sindh,7500
+103,Unknown,3,2500,Punjab,7500
+104,Laptop,3,80000,KPK,240000
+105,Monitor,2,2000,Unknown,4000
+106,Mouse,4,1500,Punjab,6000

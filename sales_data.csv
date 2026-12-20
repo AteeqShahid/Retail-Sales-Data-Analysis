@@ -1,0 +1,13 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Region,Payment_Method,Total_Sales
+101,2026-01-01,Laptop,Electronics,2,80000,Punjab,Cash,160000
+102,2026-01-02,Mouse,Accessories,5,1500,Sindh,Card,7500
+103,2026-01-03,Keyboard,Accessories,3,2500,Punjab,Cash,7500
+104,2026-01-04,Laptop,Electronics,1,80000,KPK,Online,80000
+105,2026-01-05,Monitor,Electronics,2,30000,Sindh,Card,60000
+106,2026-01-06,Mouse,Accessories,4,1500,Punjab,Cash,6000
+107,2026-01-07,Keyboard,Accessories,2,2500,KPK,Online,5000
+108,2026-01-08,Laptop,Electronics,1,80000,Punjab,Card,80000
+109,2026-01-09,Monitor,Electronics,3,30000,Sindh,Cash,90000
+110,2026-01-10,Mouse,Accessories,6,1500,KPK,Online,9000
+111,2026-01-11,Laptop,Electronics,2,80000,Punjab,Cash,160000
+112,2026-01-12,Keyboard,Accessories,4,2500,Sindh,Card,10000

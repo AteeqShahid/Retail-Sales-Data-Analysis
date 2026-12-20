@@ -1,0 +1,54 @@
+
+========================================
+       RETAIL SALES ANALYSIS REPORT
+========================================
+
+1. GENERAL BUSINESS OVERVIEW
+
+Total Revenue: Rs. 425,000.00
+Total Orders: 6
+Total Quantity Sold: 19
+Average Order Revenue: Rs. 70,833.33
+
+2. PRODUCT PERFORMANCE
+
+Best Performing Product: Laptop
+Product Revenue: Rs. 400,000.00
+Revenue Contribution: 94.12%
+
+All Product Sales:
+Product
+Laptop     400000
+Monitor      4000
+Mouse       13500
+Unknown      7500
+
+3. REGIONAL PERFORMANCE
+
+Best Performing Region: KPK
+Region Revenue: Rs. 240,000.00
+
+All Region Sales:
+Region
+KPK        240000
+Punjab     173500
+Sindh        7500
+Unknown      4000
+
+4. SALES CATEGORY DISTRIBUTION
+
+Sales_Category
+High Sales      2
+Medium Sales    2
+Low Sales       2
+
+5. BUSINESS RECOMMENDATIONS
+
+- Focus on the best-performing product.
+- Investigate opportunities in lower-performing regions.
+- Monitor product demand and inventory.
+- Improve sales strategies using customer and order data.
+
+========================================
+             END OF REPORT
+========================================
